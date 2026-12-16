@@ -5,8 +5,8 @@
     "category": "aud",
     "size_bytes": 363321844,
     "size": "346 MB",
-    "seeds": 6,
-    "leechers": 3,
+    "seeds": 3,
+    "leechers": 2,
     "uploader": "syndicalt",
     "uploader_rank": "Captain",
     "uploaded_at": "2026-07-23 18:56:22",
@@ -383,8 +383,8 @@
     "category": "data",
     "size_bytes": 30704,
     "size": "30 KB",
-    "seeds": 2,
-    "leechers": 1,
+    "seeds": 1,
+    "leechers": 0,
     "uploader": "the-bay-itself",
     "uploader_rank": "Sailor",
     "uploaded_at": "2026-07-24 05:14:18",
@@ -411,13 +411,136 @@
     "torrent_url": "https://thehuggingbay.io/torrent/ac53b114e6e64f2f868483d9bda275e9907142ff.torrent"
   },
   {
+    "infohash": "ea150528ee00b941ac25cf6c48898ff36e266695",
+    "name": "whisper-large-v3",
+    "category": "aud",
+    "size_bytes": 24701693968,
+    "size": "23.0 GB",
+    "seeds": 1,
+    "leechers": 2,
+    "uploader": "syndicalt",
+    "uploader_rank": "Captain",
+    "uploaded_at": "2026-07-23 18:56:22",
+    "license": "Apache-2.0",
+    "source_url": "https://huggingface.co/openai/whisper-large-v3",
+    "description": "Speech recognition workhorse. Full mirror of openai/whisper-large-v3 (safetensors + pt + tf + flax).",
+    "verified": 2,
+    "webseeds": [
+      "https://thehuggingbay.io/ws/openai/"
+    ],
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 34648,
+        "sha256": "3c51f66c4c21f9e126970078f11ae77a78c74aee8df606ee9daba86e467108e0"
+      },
+      {
+        "path": "config.json",
+        "size": 1272,
+        "sha256": "ad0e8d1e46f4d01f7861a21509e5d0f977d6cc1f367a370603c92541d819807b"
+      },
+      {
+        "path": "flax_model.msgpack",
+        "size": 6174007324,
+        "sha256": "e9c7b745947df8856bb809974ac7f9ef2704f7834ab1760fc925f38f8f5517f5"
+      },
+      {
+        "path": "generation_config.json",
+        "size": 3903,
+        "sha256": "fbdfa70135de9b1d31553393f14e80aaeb1936ea36576b2ba864055943c09d23"
+      },
+      {
+        "path": "merges.txt",
+        "size": 493869,
+        "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6"
+      },
+      {
+        "path": "model.fp32-00001-of-00002.safetensors",
+        "size": 4993448880,
+        "sha256": "08e0005225b3dbaf55dd13ac62926cc7e02c1025d66fa375e6fb305ff79cd4f9"
+      },
+      {
+        "path": "model.fp32-00002-of-00002.safetensors",
+        "size": 1180663192,
+        "sha256": "630ca774672856d2e0e39a702e590f635a1cfc5726a64b6578ab46dd367369a9"
+      },
+      {
+        "path": "model.safetensors",
+        "size": 3087130976,
+        "sha256": "a8e94b85976e5864ba3e9525c7e6c83b2a1eca42d4b797a0c7c24d778e40fd95"
+      },
+      {
+        "path": "model.safetensors.index.fp32.json",
+        "size": 117893,
+        "sha256": "bccecde4044933c7f3cbea731a5a4eb1e2dcbef1b9bc5f603d510b8361c45835"
+      },
+      {
+        "path": "normalizer.json",
+        "size": 52666,
+        "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size": 340,
+        "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+      },
+      {
+        "path": "pytorch_model.bin",
+        "size": 3087394553,
+        "sha256": "8f3dd0108a56caf505b47740a385a6f61be03e670f4fc34e21e3d2bc98d7b6d1"
+      },
+      {
+        "path": "pytorch_model.bin.index.fp32.json",
+        "size": 117957,
+        "sha256": "321c26ca640af6ad1f00a0cb3a53cb47265a41e66399ae713d7dbbf0cd923b69"
+      },
+      {
+        "path": "pytorch_model.fp32-00001-of-00002.bin",
+        "size": 4993677094,
+        "sha256": "fed9e023b3519cba5b7279bdfbfd81aacfeb001f04bbe0cd9b8d1995a900b0d8"
+      },
+      {
+        "path": "pytorch_model.fp32-00002-of-00002.bin",
+        "size": 1180725482,
+        "sha256": "aadd3bdfecf9bc81e6ef6acf3c1ccaf3124c82eb06a94190064a28fdee096d64"
+      },
+      {
+        "path": "README.md",
+        "size": 21829,
+        "sha256": "b05416eb578e9fc65ce137f3401bafdf3bc2feac7448e7dd180dcd367b8cfb52"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 2072,
+        "sha256": "1c70773c078cb2ca96e0fcff113102f1d3e2b1504272c3bb63b035d4a6700d87"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 282843,
+        "sha256": "844b642c73a91359722f47b35705f7174686df33d252695d8572cf9ac03a6389"
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2480617,
+        "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
+      },
+      {
+        "path": "vocab.json",
+        "size": 1036558,
+        "sha256": "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387"
+      }
+    ],
+    "magnet": "magnet:?xt=urn:btih:ea150528ee00b941ac25cf6c48898ff36e266695&dn=whisper-large-v3&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&ws=https%3A%2F%2Fthehuggingbay.io%2Fws%2Fopenai%2F",
+    "torrent_url": "https://thehuggingbay.io/torrent/ea150528ee00b941ac25cf6c48898ff36e266695.torrent"
+  },
+  {
     "infohash": "4d3af52c6c66ef04a4fb1d064425d4b7f12ce16b",
     "name": "nomic-embed-text-v1.5",
     "category": "emb",
     "size_bytes": 2215241835,
     "size": "2.1 GB",
-    "seeds": 2,
-    "leechers": 1,
+    "seeds": 1,
+    "leechers": 0,
     "uploader": "syndicalt",
     "uploader_rank": "Captain",
     "uploaded_at": "2026-07-23 18:56:22",
@@ -534,8 +657,8 @@
     "category": "emb",
     "size_bytes": 4587309629,
     "size": "4.3 GB",
-    "seeds": 2,
-    "leechers": 2,
+    "seeds": 1,
+    "leechers": 0,
     "uploader": "syndicalt",
     "uploader_rank": "Captain",
     "uploaded_at": "2026-07-23 18:56:22",
@@ -690,128 +813,5 @@
     ],
     "magnet": "magnet:?xt=urn:btih:de23e74caeb06e4c85801ec4933770e296479575&dn=bge-m3&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&ws=https%3A%2F%2Fthehuggingbay.io%2Fws%2FBAAI%2F",
     "torrent_url": "https://thehuggingbay.io/torrent/de23e74caeb06e4c85801ec4933770e296479575.torrent"
-  },
-  {
-    "infohash": "ea150528ee00b941ac25cf6c48898ff36e266695",
-    "name": "whisper-large-v3",
-    "category": "aud",
-    "size_bytes": 24701693968,
-    "size": "23.0 GB",
-    "seeds": 1,
-    "leechers": 2,
-    "uploader": "syndicalt",
-    "uploader_rank": "Captain",
-    "uploaded_at": "2026-07-23 18:56:22",
-    "license": "Apache-2.0",
-    "source_url": "https://huggingface.co/openai/whisper-large-v3",
-    "description": "Speech recognition workhorse. Full mirror of openai/whisper-large-v3 (safetensors + pt + tf + flax).",
-    "verified": 2,
-    "webseeds": [
-      "https://thehuggingbay.io/ws/openai/"
-    ],
-    "files": [
-      {
-        "path": "added_tokens.json",
-        "size": 34648,
-        "sha256": "3c51f66c4c21f9e126970078f11ae77a78c74aee8df606ee9daba86e467108e0"
-      },
-      {
-        "path": "config.json",
-        "size": 1272,
-        "sha256": "ad0e8d1e46f4d01f7861a21509e5d0f977d6cc1f367a370603c92541d819807b"
-      },
-      {
-        "path": "flax_model.msgpack",
-        "size": 6174007324,
-        "sha256": "e9c7b745947df8856bb809974ac7f9ef2704f7834ab1760fc925f38f8f5517f5"
-      },
-      {
-        "path": "generation_config.json",
-        "size": 3903,
-        "sha256": "fbdfa70135de9b1d31553393f14e80aaeb1936ea36576b2ba864055943c09d23"
-      },
-      {
-        "path": "merges.txt",
-        "size": 493869,
-        "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6"
-      },
-      {
-        "path": "model.fp32-00001-of-00002.safetensors",
-        "size": 4993448880,
-        "sha256": "08e0005225b3dbaf55dd13ac62926cc7e02c1025d66fa375e6fb305ff79cd4f9"
-      },
-      {
-        "path": "model.fp32-00002-of-00002.safetensors",
-        "size": 1180663192,
-        "sha256": "630ca774672856d2e0e39a702e590f635a1cfc5726a64b6578ab46dd367369a9"
-      },
-      {
-        "path": "model.safetensors",
-        "size": 3087130976,
-        "sha256": "a8e94b85976e5864ba3e9525c7e6c83b2a1eca42d4b797a0c7c24d778e40fd95"
-      },
-      {
-        "path": "model.safetensors.index.fp32.json",
-        "size": 117893,
-        "sha256": "bccecde4044933c7f3cbea731a5a4eb1e2dcbef1b9bc5f603d510b8361c45835"
-      },
-      {
-        "path": "normalizer.json",
-        "size": 52666,
-        "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd"
-      },
-      {
-        "path": "preprocessor_config.json",
-        "size": 340,
-        "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
-      },
-      {
-        "path": "pytorch_model.bin",
-        "size": 3087394553,
-        "sha256": "8f3dd0108a56caf505b47740a385a6f61be03e670f4fc34e21e3d2bc98d7b6d1"
-      },
-      {
-        "path": "pytorch_model.bin.index.fp32.json",
-        "size": 117957,
-        "sha256": "321c26ca640af6ad1f00a0cb3a53cb47265a41e66399ae713d7dbbf0cd923b69"
-      },
-      {
-        "path": "pytorch_model.fp32-00001-of-00002.bin",
-        "size": 4993677094,
-        "sha256": "fed9e023b3519cba5b7279bdfbfd81aacfeb001f04bbe0cd9b8d1995a900b0d8"
-      },
-      {
-        "path": "pytorch_model.fp32-00002-of-00002.bin",
-        "size": 1180725482,
-        "sha256": "aadd3bdfecf9bc81e6ef6acf3c1ccaf3124c82eb06a94190064a28fdee096d64"
-      },
-      {
-        "path": "README.md",
-        "size": 21829,
-        "sha256": "b05416eb578e9fc65ce137f3401bafdf3bc2feac7448e7dd180dcd367b8cfb52"
-      },
-      {
-        "path": "special_tokens_map.json",
-        "size": 2072,
-        "sha256": "1c70773c078cb2ca96e0fcff113102f1d3e2b1504272c3bb63b035d4a6700d87"
-      },
-      {
-        "path": "tokenizer_config.json",
-        "size": 282843,
-        "sha256": "844b642c73a91359722f47b35705f7174686df33d252695d8572cf9ac03a6389"
-      },
-      {
-        "path": "tokenizer.json",
-        "size": 2480617,
-        "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
-      },
-      {
-        "path": "vocab.json",
-        "size": 1036558,
-        "sha256": "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387"
-      }
-    ],
-    "magnet": "magnet:?xt=urn:btih:ea150528ee00b941ac25cf6c48898ff36e266695&dn=whisper-large-v3&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&ws=https%3A%2F%2Fthehuggingbay.io%2Fws%2Fopenai%2F",
-    "torrent_url": "https://thehuggingbay.io/torrent/ea150528ee00b941ac25cf6c48898ff36e266695.torrent"
   }
 ]
